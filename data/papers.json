@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15T15:24:20.568403+00:00",
-  "last_checked_at": "2026-12-15T15:24:20.568403+00:00",
+  "updated_at": "2026-12-16T09:29:45.912916+00:00",
+  "last_checked_at": "2026-12-16T09:29:45.912916+00:00",
   "source": "OpenAlex",
   "lookback_days": 365,
   "query_start_date": "2026-11-16",
   "journal_count": 12,
   "successful_journal_count": 12,
-  "examined_work_count": 105,
+  "examined_work_count": 108,
   "fetched_matching_count": 12,
-  "new_paper_count": 1,
-  "refreshed_paper_count": 11,
+  "new_paper_count": 0,
+  "refreshed_paper_count": 12,
   "paper_count": 315,
   "errors": [],
   "papers": [
@@ -41,7 +41,7 @@
       "doi_url": "https://doi.org/10.1287/mnsc.2024.05263",
       "journal_url": "https://doi.org/10.1287/mnsc.2024.05263",
       "url": "https://doi.org/10.1287/mnsc.2024.05263",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "W4401288298",
