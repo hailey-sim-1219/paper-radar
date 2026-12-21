@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T23:51:36.663216+00:00",
-  "last_checked_at": "2026-12-19T23:51:36.663216+00:00",
+  "updated_at": "2026-12-21T00:23:02.172967+00:00",
+  "last_checked_at": "2026-12-21T00:23:02.172967+00:00",
   "source": "OpenAlex",
   "lookback_days": 365,
-  "query_start_date": "2026-11-20",
+  "query_start_date": "2026-11-21",
   "journal_count": 12,
   "successful_journal_count": 12,
-  "examined_work_count": 101,
+  "examined_work_count": 104,
   "fetched_matching_count": 11,
   "new_paper_count": 0,
   "refreshed_paper_count": 11,
@@ -26,7 +26,7 @@
       "publication_date": "2026-12-14",
       "abstract": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users substitute toward off-platform AI services. Whereas GenAI’s introduction activates both channels, an AIGC ban selectively reverses the internal channel while leaving external substitution intact. We exploit the staggered adoption of AIGC bans across the Stack Exchange network and employ generalized synthetic control methods to show that banning AIGC leads to significant declines in the quantity and quality of answers, followed by contractions in question quantity and quality and reduced problem-solving effectiveness. These effects are not driven solely by the mechanical removal of AI-generated content, but arise from incomplete human replacement of lower average quality—the reversal of AI-enabled content democratization—and from negative cross-side spillovers from diminished answer supply, particularly for high-quality inquiries. Consistently, these effects are stronger in science, technology, engineering, and mathematics (STEM)-related forums, where GenAI is more capable, and among low-status users, who are more sensitive to answer availability and quality. A complementary design disentangles the positive effects of the internal channel from the negative impact of external substitution. Our findings contribute to research on generative AI and user-generated content and provide guidance for AI governance and content moderation. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05263 .",
       "first_seen_at": "2026-12-16",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Difference-in-Differences",
         "Synthetic Control"
@@ -62,7 +62,7 @@
       "publication_date": "2026-12-07",
       "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
       "first_seen_at": "2026-12-09",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Field Experiment"
       ],
@@ -93,7 +93,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Depression is a common mental disorder involving a depressed mood or the loss of pleasure for long periods, which can have serious societal and financial impacts. Social media-based depression detection is an effective method for facilitating early intervention to mitigate these impacts. Because decisions about whether to intervene based on such detection can have significant consequences for individuals, the reliability and interpretability of the detection process are essential. Although a few studies have explained such decisions based on the importance of linguistic or demographic features, these explanations do not directly relate to depression diagnostic criteria that are based on symptoms. To fill this gap, we developed a “focused temporal prototype network” (FTPNet) to detect depression and provide interpretations based on depressive symptoms as well as their temporal distribution. Extensive evaluations using large-scale datasets show that FTPNet outperformed comprehensive benchmark methods with an F1-score of 0.864. Our results also reveal fine-grained and emerging manifestations of depressive symptoms, such as “sharing admiration for a different life,” that are unnoted in traditional depression surveys like the Patient Health Questionnaire-9 (PHQ-9). We further conducted a user study to demonstrate improved interpretability over the benchmark. This study contributes to the information systems literature by introducing an interpretable approach to depression detection that models the temporal distribution of depressive symptoms. In practice, multiple stakeholders, such as social media platforms and volunteers, could apply our approach to identify depressed users and deliver targeted assistance.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Other Quantitative Empirical"
       ],
@@ -124,7 +124,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Previous research on recommender systems has primarily focused on the short-term effects of recommendations on customer search and purchase behaviors. This study investigates the effect of a recommender system on customer loyalty and long-run retail sales using a randomized field experiment. We manipulated the presence vs. absence of product recommendations from an item-based collaborative filtering recommender system at an online retailer. The results reveal that displaying recommendations increases consumers’ purchases of recommended products, but at the cost of reduced sales of non-recommended products, potentially failing to increase total sales in the short run. Nevertheless, consumers’ shift of focus (to recommended products) due to the presence of recommendations plays an important role in enhancing customer loyalty. When recommendations are disabled, our findings suggest that long-term sales decrease significantly due to reduced customer loyalty. The results show that the loyalty effect is primarily driven by a preference effect, in which displaying recommendations induces consumers to view more recommended products, enhancing their shopping experience and increasing repeat visits. For returning customers, who may consider product recommendations a necessary element of a desirable shopping experience, a one-time disablement of recommendations can directly lead to defection. The findings provide insights into the true value of recommender systems.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Field Experiment"
       ],
@@ -154,7 +154,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Field Experiment"
       ],
@@ -193,7 +193,7 @@
       "doi_url": "https://doi.org/10.25300/misq/2025/19559",
       "journal_url": "https://doi.org/10.25300/misq/2025/19559",
       "url": "https://doi.org/10.25300/misq/2025/19559",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "is_new": false
     },
     {
@@ -211,7 +211,7 @@
       "publication_date": "2026-11-30",
       "abstract": "During threatening and uncertain situations, individuals often turn to rumours to collectively make sense of unfolding events. When such rumours spread rapidly and without verification, they can intensify uncertainty and lead to adverse consequences. To encourage more careful assessment of rumours, we introduce an intervention—poster rating—that captures posters’ evaluations of rumours at the time of sharing. To assess the relative effectiveness of this intervention, we also examine two existing mechanisms: hedging language, which signals uncertainty in rumour content, and community rating, which conveys aggregated assessments from other users. We rely on a metacognitive perspective to guide our empirical design and development. We then compare poster rating to existing mechanisms (hedging language and community rating) to demonstrate its utility. Using a randomized online experiment (n = 447) preceded by two pilot experiments, our analysis indicates that hedging language, community rating, and poster rating increase plausibility perceptions for high-certainty rumours. However, only the intervention of poster rating reduces plausibility perceptions for low-certainty rumours; the interventions of hedging language and community rating produce no significant effects. Overall, the study highlights the distinct and complementary role of poster rating, suggesting its potential to support more critical processing of online information.",
       "first_seen_at": "2026-12-04",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "A/B Test"
       ],
@@ -241,7 +241,7 @@
       "publication_date": "2026-11-30",
       "abstract": "In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets. This paper was accepted by Wolfram Wiesemann, data science. Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen). Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .",
       "first_seen_at": "2026-12-03",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Discrete Choice Model"
       ],
@@ -268,7 +268,7 @@
       "publication_date": "2026-11-25",
       "abstract": "Research on Generative AI (GenAI) and work reports both productivity-compressing and inequality-expanding effects, leaving open a central question for organizations: Who benefits from GenAI and on which specific tasks? I address this question through a randomized controlled trial in competitive university debating, where participants are randomly assigned access to GenAI. Although most previous experimental work examines the impact of GenAI on written activities and across individuals, this setting allows me to study the impact of GenAI on a knowledge-intensive spoken activity and to identify heterogeneous effects across subtasks. I find that GenAI expands performance inequality in this setting. Consistent with recent theories on GenAI and work, results show that high-ability participants experience significantly larger gains from GenAI usage than their lower-ability counterparts in judgment-intensive subtasks, whereas lower-ability individuals only improve their performance in less expert components of debating, where GenAI can be used as a substitute. If these inequality-expanding effects generalize to similar spoken settings where complex ideas must be internalized and explained, rather than simply written, they would have important implications for understanding the impact of GenAI on work and inequality. This paper was accepted by Maria Guadalupe, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01063 .",
       "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Randomized Experiment"
       ],
@@ -298,7 +298,7 @@
       "publication_date": "2026-11-24",
       "abstract": "It is well established that Chain-of-Thought (CoT) reasoning improves model performance in Generative Artificial Intelligence (GenAI). Far less understood is whether presenting CoT reasoning in AI-enabled interfaces enhances users’ perceived trust in GenAI’s competence in performing tasks. Drawing on the Heuristic-Systematic Model, we develop a theoretical framework in which CoT presence and quality trigger either heuristic perceptions of transparency or systematic perceptions of diagnosticity and germane cognitive load, with distinct mechanisms across task-difficulty conditions. Across a series of online experiments, we identify two key findings. First, high-quality CoT consistently enhances perceived trust in GenAI’s ability to generate correct outputs, regardless of task difficulty. Notably, under high-difficulty conditions, users’ trust in GenAI is primarily driven by the greater germane cognitive load perceived from high-quality CoT, whereas under low-difficulty conditions, trust is primarily driven by perceived transparency or diagnosticity. Second, low-quality CoT reduces users’ competence trust in GenAI that generates incorrect outputs only under low-difficulty conditions and only when users engage in careful processing, operating through perceived diagnosticity. Yet, under high-difficulty conditions, low-quality CoT amplifies trust via perceived transparency. By disentangling the cognitive pathways through which CoT shapes competence trust in GenAI and by identifying task difficulty as a critical boundary condition, these findings deepen our understanding of transparent reasoning in AI interfaces and offer valuable insights for deploying CoT in GenAI systems.",
       "first_seen_at": "2026-11-26",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "A/B Test"
       ],
@@ -328,7 +328,7 @@
       "publication_date": "2026-11-24",
       "abstract": "The rising dominance of superplatforms raises concerns about conflicts of interest and externalities on innovation, because they act as both marketplace gatekeepers and strategic investors. Studying Google’s dual role via Google Ventures (GV) and the Android marketplace, we find Google-backed startups receive 115% more reviews, 12% higher ratings, and 77% fewer bug complaints than their iOS counterparts—despite no major app updates. These gains are consistent with selective review removal and platform promotion. Using a difference-in-differences approach with iOS versions as controls, we isolate treatment from selection effects. Our findings challenge platform neutrality and highlight subtle mechanisms of competitive distortion. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The Online Appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03354 .",
       "first_seen_at": "2026-11-26",
-      "last_seen_at": "2026-12-20",
+      "last_seen_at": "2026-12-21",
       "methods": [
         "Difference-in-Differences"
       ],
