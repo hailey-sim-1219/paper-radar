@@ -1,18 +1,48 @@
 {
-  "updated_at": "2026-12-30T01:52:03.820568+00:00",
-  "last_checked_at": "2026-12-30T01:52:03.820568+00:00",
+  "updated_at": "2026-12-31T01:42:02.528488+00:00",
+  "last_checked_at": "2026-12-31T01:42:02.528488+00:00",
   "source": "OpenAlex",
   "lookback_days": 365,
-  "query_start_date": "2026-11-30",
+  "query_start_date": "2026-12-01",
   "journal_count": 12,
   "successful_journal_count": 12,
-  "examined_work_count": 104,
-  "fetched_matching_count": 9,
+  "examined_work_count": 103,
+  "fetched_matching_count": 7,
   "new_paper_count": 0,
-  "refreshed_paper_count": 9,
+  "refreshed_paper_count": 7,
   "paper_count": 316,
   "errors": [],
   "papers": [
+    {
+      "id": "W7140163700",
+      "doi": "10.1016/j.dss.2026.114821",
+      "title": "Addressing collective turnover among IT professionals: Does knowledge diversity matter and can leaders' network positioning help?",
+      "authors": [
+        "Xin Wei",
+        "Wei He",
+        "Hengshu Zhu",
+        "Hui Xiong"
+      ],
+      "journal": "Decision Support Systems",
+      "journal_short": "DSS",
+      "publication_date": "2026-12-26",
+      "abstract": "Voluntary collective turnover threatens workforce stability in knowledge-intensive IT organizations, yet the implications of knowledge diversity for unit-level retention remain unclear. Moving beyond static demographic proxies, we conceptualize unit-level knowledge diversity (UKD) as a time-varying attribute that reflects the evolving distribution of employee skills. Using a six-wave, semiannual panel from 2016 to 2018 at a multinational IT firm, we apply unsupervised text mining to measure time-varying UKD and use econometric analysis to examine its relationship with collective turnover. Our results show that greater UKD increases collective turnover, and this relationship is attenuated when unit leaders occupy more central positions in the organization's enterprise instant-messaging network. By integrating computational measurement techniques and digital network data, this study advances understanding of how evolving knowledge structures affect workforce stability over time. It also informs talent analytics and technology-enabled workforce decision-making in knowledge-intensive organizations.",
+      "first_seen_at": "2026-12-28",
+      "last_seen_at": "2026-12-31",
+      "methods": [
+        "Econometric Analysis"
+      ],
+      "topics": [
+        "Decision Making"
+      ],
+      "is_quantitative": true,
+      "cited_by_count": 0,
+      "open_access": true,
+      "doi_url": "https://doi.org/10.1016/j.dss.2026.114821",
+      "journal_url": "https://doi.org/10.1016/j.dss.2026.114821",
+      "url": "https://doi.org/10.1016/j.dss.2026.114821",
+      "is_new": false
+    },
     {
       "id": "W4393925610",
       "doi": "10.1287/mnsc.2024.05263",
@@ -26,7 +56,7 @@
       "publication_date": "2026-12-14",
       "abstract": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users substitute toward off-platform AI services. Whereas GenAI’s introduction activates both channels, an AIGC ban selectively reverses the internal channel while leaving external substitution intact. We exploit the staggered adoption of AIGC bans across the Stack Exchange network and employ generalized synthetic control methods to show that banning AIGC leads to significant declines in the quantity and quality of answers, followed by contractions in question quantity and quality and reduced problem-solving effectiveness. These effects are not driven solely by the mechanical removal of AI-generated content, but arise from incomplete human replacement of lower average quality—the reversal of AI-enabled content democratization—and from negative cross-side spillovers from diminished answer supply, particularly for high-quality inquiries. Consistently, these effects are stronger in science, technology, engineering, and mathematics (STEM)-related forums, where GenAI is more capable, and among low-status users, who are more sensitive to answer availability and quality. A complementary design disentangles the positive effects of the internal channel from the negative impact of external substitution. Our findings contribute to research on generative AI and user-generated content and provide guidance for AI governance and content moderation. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05263 .",
       "first_seen_at": "2026-12-16",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "methods": [
         "Difference-in-Differences",
         "Synthetic Control"
@@ -62,7 +92,7 @@
       "publication_date": "2026-12-07",
       "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
       "first_seen_at": "2026-12-09",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "methods": [
         "Field Experiment"
       ],
@@ -80,36 +110,6 @@
       "is_new": false
     },
     {
-      "id": "W7140163700",
-      "doi": "10.1016/j.dss.2026.114821",
-      "title": "Addressing collective turnover among IT professionals: Does knowledge diversity matter and can leaders' network positioning help?",
-      "authors": [
-        "Xin Wei",
-        "Wei He",
-        "Hengshu Zhu",
-        "Hui Xiong"
-      ],
-      "journal": "Decision Support Systems",
-      "journal_short": "DSS",
-      "publication_date": "2026-12-01",
-      "abstract": "Voluntary collective turnover threatens workforce stability in knowledge-intensive IT organizations, yet the implications of knowledge diversity for unit-level retention remain unclear. Moving beyond static demographic proxies, we conceptualize unit-level knowledge diversity (UKD) as a time-varying attribute that reflects the evolving distribution of employee skills. Using a six-wave, semiannual panel from 2016 to 2018 at a multinational IT firm, we apply unsupervised text mining to measure time-varying UKD and use econometric analysis to examine its relationship with collective turnover. Our results show that greater UKD increases collective turnover, and this relationship is attenuated when unit leaders occupy more central positions in the organization's enterprise instant-messaging network. By integrating computational measurement techniques and digital network data, this study advances understanding of how evolving knowledge structures affect workforce stability over time. It also informs talent analytics and technology-enabled workforce decision-making in knowledge-intensive organizations.",
-      "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
-      "methods": [
-        "Econometric Analysis"
-      ],
-      "topics": [
-        "Decision Making"
-      ],
-      "is_quantitative": true,
-      "cited_by_count": 0,
-      "open_access": true,
-      "doi_url": "https://doi.org/10.1016/j.dss.2026.114821",
-      "journal_url": "https://doi.org/10.1016/j.dss.2026.114821",
-      "url": "https://doi.org/10.1016/j.dss.2026.114821",
-      "is_new": false
-    },
-    {
       "id": "W7128600907",
       "doi": "10.25300/misq/2025/18897",
       "title": "Symptoms and Their Temporal Distribution: An Interpretable AI Approach for Depression Detection On Social Media",
@@ -123,7 +123,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Depression is a common mental disorder involving a depressed mood or the loss of pleasure for long periods, which can have serious societal and financial impacts. Social media-based depression detection is an effective method for facilitating early intervention to mitigate these impacts. Because decisions about whether to intervene based on such detection can have significant consequences for individuals, the reliability and interpretability of the detection process are essential. Although a few studies have explained such decisions based on the importance of linguistic or demographic features, these explanations do not directly relate to depression diagnostic criteria that are based on symptoms. To fill this gap, we developed a “focused temporal prototype network” (FTPNet) to detect depression and provide interpretations based on depressive symptoms as well as their temporal distribution. Extensive evaluations using large-scale datasets show that FTPNet outperformed comprehensive benchmark methods with an F1-score of 0.864. Our results also reveal fine-grained and emerging manifestations of depressive symptoms, such as “sharing admiration for a different life,” that are unnoted in traditional depression surveys like the Patient Health Questionnaire-9 (PHQ-9). We further conducted a user study to demonstrate improved interpretability over the benchmark. This study contributes to the information systems literature by introducing an interpretable approach to depression detection that models the temporal distribution of depressive symptoms. In practice, multiple stakeholders, such as social media platforms and volunteers, could apply our approach to identify depressed users and deliver targeted assistance.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "methods": [
         "Other Quantitative Empirical"
       ],
@@ -154,7 +154,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Previous research on recommender systems has primarily focused on the short-term effects of recommendations on customer search and purchase behaviors. This study investigates the effect of a recommender system on customer loyalty and long-run retail sales using a randomized field experiment. We manipulated the presence vs. absence of product recommendations from an item-based collaborative filtering recommender system at an online retailer. The results reveal that displaying recommendations increases consumers’ purchases of recommended products, but at the cost of reduced sales of non-recommended products, potentially failing to increase total sales in the short run. Nevertheless, consumers’ shift of focus (to recommended products) due to the presence of recommendations plays an important role in enhancing customer loyalty. When recommendations are disabled, our findings suggest that long-term sales decrease significantly due to reduced customer loyalty. The results show that the loyalty effect is primarily driven by a preference effect, in which displaying recommendations induces consumers to view more recommended products, enhancing their shopping experience and increasing repeat visits. For returning customers, who may consider product recommendations a necessary element of a desirable shopping experience, a one-time disablement of recommendations can directly lead to defection. The findings provide insights into the true value of recommender systems.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "methods": [
         "Field Experiment"
       ],
@@ -184,7 +184,7 @@
       "publication_date": "2026-12-01",
       "abstract": "Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "methods": [
         "Field Experiment"
       ],
@@ -223,7 +223,7 @@
       "doi_url": "https://doi.org/10.25300/misq/2025/19559",
       "journal_url": "https://doi.org/10.25300/misq/2025/19559",
       "url": "https://doi.org/10.25300/misq/2025/19559",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "is_new": false
     },
     {
